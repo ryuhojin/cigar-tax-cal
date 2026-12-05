@@ -2,17 +2,17 @@
   "source": "Korea Customs Service weekly import exchange rates",
   "sourceUrl": "https://www.data.go.kr/data/15101230/openapi.do",
   "rateType": "import",
-  "weekStart": "2026-11-29",
-  "weekEnd": "2026-12-05",
-  "generatedAt": "2026-11-28T22:29:36.448Z",
+  "weekStart": "2026-12-06",
+  "weekEnd": "2026-12-12",
+  "generatedAt": "2026-12-05T22:42:29.123Z",
   "rates": {
-    "USD": 1342.82,
-    "EUR": 1471.44,
-    "CHF": 1605.11,
-    "HKD": 171.29,
-    "GBP": 1757.96,
-    "CNY": 201.42,
-    "JPY": 8.4409,
-    "AUD": 890.46
+    "USD": 1329.32,
+    "EUR": 1444.72,
+    "CHF": 1573.03,
+    "HKD": 169.68,
+    "GBP": 1732.03,
+    "CNY": 199.57,
+    "JPY": 8.2917,
+    "AUD": 881.3
   }
 }
